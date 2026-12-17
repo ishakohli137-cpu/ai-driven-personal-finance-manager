@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinSight AI — AI-Driven Personal Finance Manager</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="landing-nav">
+    <div class="d-flex align-items-center gap-2">
+      <div class="sidebar-logo" style="width:34px;height:34px;font-size:0.9rem;">AI</div>
+      <strong>FinSight AI</strong>
+    </div>
+    <div class="d-flex gap-2">
+      <a href="login.html" class="btn-fintech btn-fintech-outline" style="color:#ffffff;border-color:rgba(255,255,255,0.28);">Sign In</a>
+      <a href="register.html" class="btn-fintech btn-fintech-primary">Get Started</a>
+    </div>
+  </header>
+
+  <section class="landing-hero">
+    <span class="badge-pill badge-ml mb-3" style="background:rgba(99,102,241,0.25);color:#e0e7ff;">
+      <i class="bi bi-cpu"></i> Local Scikit-Learn ML · MySQL · Flask REST API
+    </span>
+    <h1>Intelligent Personal Finance Management Powered by Local Machine Learning</h1>
+    <p>
+      Track income and expenses, automatically categorize transactions with Random Forest,
+      forecast monthly expenditure using Linear Regression, and discover spending behavior
+      profiles via K-Means Clustering — 100% locally with zero external AI APIs.
+    </p>
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a href="register.html" class="btn-fintech btn-fintech-primary" style="padding:0.75rem 1.5rem;">
+        <i class="bi bi-person-plus"></i> Create Free Account
+      </a>
+      <a href="login.html" class="btn-fintech btn-fintech-outline" style="color:#ffffff;border-color:rgba(255,255,255,0.3);padding:0.75rem 1.5rem;">
+        <i class="bi bi-box-arrow-in-right"></i> Open Dashboard
+      </a>
+    </div>
+  </section>
+
+  <section class="landing-section">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Three Core Machine Learning Engines</h2>
+      <p class="text-muted">Trained locally using Scikit-learn, Pandas, NumPy, and Joblib on real financial patterns.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="surface-card h-100">
+          <span class="badge-pill badge-ml mb-2">Supervised Classification</span>
+          <h3 class="h5 fw-bold">1. Random Forest Classifier</h3>
+          <p class="text-muted mb-0" style="font-size:0.9rem;">
+            Converts transaction descriptions with TF-IDF and amount features to predict expense
+            categories automatically, displaying confidence scores and learning from manual corrections.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="surface-card h-100">
+          <span class="badge-pill badge-income mb-2">Supervised Regression</span>
+          <h3 class="h5 fw-bold">2. Linear Regression</h3>
+          <p class="text-muted mb-0" style="font-size:0.9rem;">
+            Aggregates historical monthly expenses from MySQL to estimate upcoming monthly spending
+            and reports MAE, MSE, RMSE, and R² evaluation metrics transparently.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="surface-card h-100">
+          <span class="badge-pill badge-warning mb-2">Unsupervised Clustering</span>
+          <h3 class="h5 fw-bold">3. K-Means Clustering</h3>
+          <p class="text-muted mb-0" style="font-size:0.9rem;">
+            Standardizes 9 monthly financial indicators using StandardScaler to assign users to
+            data-driven spending profiles (Low, Moderate, or High Spending).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

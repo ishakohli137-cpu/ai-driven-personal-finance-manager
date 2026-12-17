@@ -1,0 +1,169 @@
+description,amount,category,transaction_date
+Swiggy food order,340.00,Food,2025-12-03
+Uber cab ride to office,220.00,Transport,2025-12-04
+Monthly house rent transfer,12000.00,Rent,2025-12-05
+BSES electricity bill payment,1850.00,Bills,2025-12-06
+Amazon online electronics order,2499.00,Shopping,2025-12-08
+Netflix monthly subscription,499.00,Entertainment,2025-12-10
+Apollo Pharmacy medicines,420.00,Healthcare,2025-12-11
+Coursera online certification course,2200.00,Education,2025-12-13
+IRCTC train ticket booking,1150.00,Travel,2025-12-16
+Friend birthday gift,750.00,Other,2025-12-18
+BigBasket grocery delivery,1480.00,Food,2025-12-20
+Metro card recharge,500.00,Transport,2025-12-22
+JioFiber broadband internet bill,825.00,Bills,2025-12-24
+Flipkart fashion apparel,1399.00,Shopping,2025-12-26
+BookMyShow movie tickets,680.00,Entertainment,2025-12-28
+Zomato dinner delivery,460.00,Food,2026-01-03
+IndianOil petrol refill,1500.00,Transport,2026-01-04
+Monthly house rent transfer,12000.00,Rent,2026-01-05
+Tata Power monthly electricity,1920.00,Bills,2026-01-06
+Myntra casual shirts and jeans,1890.00,Shopping,2026-01-08
+Spotify premium music plan,119.00,Entertainment,2026-01-10
+Dr Lal PathLabs blood test,1100.00,Healthcare,2026-01-12
+Udemy Python bootcamp course,549.00,Education,2026-01-14
+MakeMyTrip hotel stay,3400.00,Travel,2026-01-17
+Laundry and dry cleaning service,320.00,Other,2026-01-19
+DMart supermarket groceries,2100.00,Food,2026-01-21
+Ola auto rickshaw trip,130.00,Transport,2026-01-24
+Airtel postpaid mobile recharge,599.00,Bills,2026-01-26
+PVR Cinemas IMAX show,840.00,Entertainment,2026-01-28
+Dominos pizza meal,520.00,Food,2026-02-02
+Rapido bike taxi,85.00,Transport,2026-02-04
+Monthly house rent transfer,12000.00,Rent,2026-02-05
+Indane cooking gas cylinder,920.00,Bills,2026-02-07
+Nykaa skincare and cosmetics,1150.00,Shopping,2026-02-09
+Practo doctor consultation fee,600.00,Healthcare,2026-02-11
+Amazon academic reference books,890.00,Education,2026-02-14
+RedBus intercity sleeper bus,980.00,Travel,2026-02-16
+Salon haircut and grooming,450.00,Other,2026-02-18
+Blinkit instant groceries,480.00,Food,2026-02-20
+Airport cab pickup,720.00,Transport,2026-02-22
+Amazon Prime Video renewal,299.00,Entertainment,2026-02-24
+Decathlon sports gear,1650.00,Shopping,2026-02-26
+Starbucks coffee and snack,380.00,Food,2026-03-02
+Metro card recharge,600.00,Transport,2026-03-04
+Monthly house rent transfer,12500.00,Rent,2026-03-05
+ACT Fibernet WiFi bill,999.00,Bills,2026-03-06
+Croma headphones accessory,2499.00,Shopping,2026-03-09
+1mg online medicine order,540.00,Healthcare,2026-03-11
+Crossword stationery and notebooks,420.00,Education,2026-03-13
+INOX multiplex popcorn and tickets,760.00,Entertainment,2026-03-15
+IndiGo flight ticket,4850.00,Travel,2026-03-18
+Courier and India Post parcel,210.00,Other,2026-03-20
+Zepto fruits and vegetables,390.00,Food,2026-03-23
+Uber cab ride to office,260.00,Transport,2026-03-25
+BSES electricity bill payment,2150.00,Bills,2026-03-27
+Haldirams lunch thali,310.00,Food,2026-04-02
+HPCL fuel station diesel,1600.00,Transport,2026-04-04
+Monthly house rent transfer,12500.00,Rent,2026-04-05
+Municipal water supply bill,450.00,Bills,2026-04-07
+Ajio footwear purchase,1599.00,Shopping,2026-04-09
+Disney Hotstar annual plan,899.00,Entertainment,2026-04-11
+PharmEasy prescription refill,680.00,Healthcare,2026-04-13
+Exam registration fee,1200.00,Education,2026-04-15
+OYO weekend room booking,2100.00,Travel,2026-04-18
+Home hardware repair item,520.00,Other,2026-04-20
+Restaurant family dinner,1650.00,Food,2026-04-23
+City bus monthly pass,650.00,Transport,2026-04-25
+Reliance Trends clothing,2100.00,Shopping,2026-04-27
+McDonalds burger combo,340.00,Food,2026-05-02
+FASTag highway toll recharge,500.00,Transport,2026-05-04
+Monthly house rent transfer,12500.00,Rent,2026-05-05
+Jio prepaid mobile plan,666.00,Bills,2026-05-07
+Lenskart eyeglasses frame,2200.00,Shopping,2026-05-09
+PlayStation Store game purchase,1999.00,Entertainment,2026-05-12
+Dental clinic checkup and cleaning,1200.00,Healthcare,2026-05-14
+Data science workshop pass,1100.00,Education,2026-05-16
+IRCTC train ticket booking,1420.00,Travel,2026-05-19
+Charity donation transfer,500.00,Other,2026-05-21
+BigBasket grocery delivery,1950.00,Food,2026-05-24
+Ola auto rickshaw trip,150.00,Transport,2026-05-26
+Tata Power monthly electricity,2650.00,Bills,2026-05-28
+Swiggy food order,410.00,Food,2026-06-02
+IndianOil petrol refill,1800.00,Transport,2026-06-04
+Monthly house rent transfer,12500.00,Rent,2026-06-05
+JioFiber broadband internet bill,849.00,Bills,2026-06-07
+IKEA home decor items,2450.00,Shopping,2026-06-09
+Bowling alley weekend outing,1100.00,Entertainment,2026-06-12
+Eye checkup ophthalmology visit,800.00,Healthcare,2026-06-14
+Unacademy test series subscription,1800.00,Education,2026-06-16
+Goibibo resort reservation,4200.00,Travel,2026-06-19
+Pet food and supplies,780.00,Other,2026-06-21
+Zomato dinner delivery,590.00,Food,2026-06-24
+Bike service and engine oil,1150.00,Transport,2026-06-26
+Bata formal shoes,1799.00,Shopping,2026-06-28
+KFC chicken bucket,649.00,Food,2026-07-02
+Uber cab ride to office,290.00,Transport,2026-07-04
+Monthly house rent transfer,13000.00,Rent,2026-07-05
+BSES electricity bill payment,2890.00,Bills,2026-07-07
+Amazon online electronics order,3299.00,Shopping,2026-07-09
+Netflix monthly subscription,649.00,Entertainment,2026-07-11
+Physiotherapy session fee,900.00,Healthcare,2026-07-13
+Printout and project binding,350.00,Education,2026-07-15
+Airbnb vacation apartment,4600.00,Travel,2026-07-18
+ATM cash withdrawal miscellaneous,1500.00,Other,2026-07-21
+DMart supermarket groceries,2450.00,Food,2026-07-23
+Metro card recharge,700.00,Transport,2026-07-25
+Airtel postpaid mobile recharge,799.00,Bills,2026-07-27
+Cafe Coffee Day cappuccino,280.00,Food,2026-08-02
+Auto fare railway station,160.00,Transport,2026-08-04
+Monthly house rent transfer,13000.00,Rent,2026-08-05
+Mahanagar piped gas bill,680.00,Bills,2026-08-07
+Zara weekend shopping,3400.00,Shopping,2026-08-10
+Concert and live event pass,1800.00,Entertainment,2026-08-12
+Health insurance premium,3200.00,Healthcare,2026-08-14
+Library membership renewal,600.00,Education,2026-08-16
+Vistara airline ticket,5600.00,Travel,2026-08-19
+Miscellaneous household expense,490.00,Other,2026-08-21
+Chai Point tea and breakfast,180.00,Food,2026-08-23
+Parking fee shopping mall,90.00,Transport,2026-08-25
+Tata Play DTH recharge,450.00,Bills,2026-08-27
+Local bakery bread and milk,140.00,Food,2026-09-02
+IndianOil petrol refill,1950.00,Transport,2026-09-04
+Monthly house rent transfer,13000.00,Rent,2026-09-05
+Tata Power monthly electricity,2750.00,Bills,2026-09-07
+Flipkart fashion apparel,2150.00,Shopping,2026-09-10
+BookMyShow movie tickets,780.00,Entertainment,2026-09-12
+Apollo Pharmacy medicines,590.00,Healthcare,2026-09-14
+Coursera online certification course,2499.00,Education,2026-09-16
+MakeMyTrip hotel stay,4100.00,Travel,2026-09-19
+Bank locker annual fee,1200.00,Other,2026-09-21
+Blinkit instant groceries,620.00,Food,2026-09-24
+Rapido bike taxi,110.00,Transport,2026-09-26
+Myntra casual shirts and jeans,2650.00,Shopping,2026-09-28
+Swiggy food order,480.00,Food,2026-10-02
+Uber cab ride to office,310.00,Transport,2026-10-04
+Monthly house rent transfer,13000.00,Rent,2026-10-05
+ACT Fibernet WiFi bill,1099.00,Bills,2026-10-07
+Amazon online electronics order,3899.00,Shopping,2026-10-10
+YouTube Premium membership,149.00,Entertainment,2026-10-12
+Dr Lal PathLabs blood test,1450.00,Healthcare,2026-10-14
+Udemy Python bootcamp course,699.00,Education,2026-10-16
+IRCTC train ticket booking,1650.00,Travel,2026-10-19
+Friend birthday gift,950.00,Other,2026-10-21
+BigBasket grocery delivery,2280.00,Food,2026-10-24
+Ola auto rickshaw trip,175.00,Transport,2026-10-26
+Credit card utility bill payment,2100.00,Bills,2026-10-28
+Zomato dinner delivery,640.00,Food,2026-11-02
+Metro card recharge,800.00,Transport,2026-11-04
+Monthly house rent transfer,13500.00,Rent,2026-11-05
+BSES electricity bill payment,2450.00,Bills,2026-11-07
+Nykaa skincare and cosmetics,1750.00,Shopping,2026-11-10
+PVR Cinemas IMAX show,960.00,Entertainment,2026-11-12
+First aid and vitamins,420.00,Healthcare,2026-11-14
+College semester tuition fee,12000.00,Education,2026-11-16
+RedBus intercity sleeper bus,1250.00,Travel,2026-11-19
+Laundry and dry cleaning service,390.00,Other,2026-11-21
+Restaurant family dinner,1980.00,Food,2026-11-24
+Airport cab pickup,890.00,Transport,2026-11-26
+Dominos pizza meal,590.00,Food,2026-12-01
+HPCL fuel station diesel,2100.00,Transport,2026-12-03
+Apartment maintenance charges,2800.00,Rent,2026-12-05
+JioFiber broadband internet bill,999.00,Bills,2026-12-06
+Decathlon sports gear,2300.00,Shopping,2026-12-08
+Netflix monthly subscription,649.00,Entertainment,2026-12-10
+Practo doctor consultation fee,750.00,Healthcare,2026-12-11
+Amazon academic reference books,1150.00,Education,2026-12-13
+IndiGo flight ticket,5900.00,Travel,2026-12-15
+Salon haircut and grooming,550.00,Other,2026-12-16

@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+.env.local
+
+# Python virtual environment & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Trained ML artifacts (generated locally via ml/training scripts)
+ml/saved_models/*.joblib
+ml/saved_models/*.pkl
+
+# Logs & temporary files
+*.log
+logs/
+tmp/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
